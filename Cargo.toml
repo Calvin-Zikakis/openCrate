@@ -24,7 +24,7 @@ oc-player = { path = "crates/oc-player" }
 oc-tag = { path = "crates/oc-tag" }
 oc-organize = { path = "crates/oc-organize" }
 rbl-db = { path = "vendor/rbxport/crates/rbl-db" }
-lofty = "0.25.4"
+lofty = "0.26.0"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
@@ -32,7 +32,7 @@ rusqlite = { version = "0.40", features = ["bundled", "backup"] }
 unicode-normalization = "0.1"
 tempfile = "3"
 percent-encoding = "2.3"
-quick-xml = "0.42"
+quick-xml = "0.43"
 sha2 = "0.11"
 rustfft = "6.4"
 symphonia = { version = "0.6.1", default-features = false, features = ["aiff", "wav", "pcm", "flac", "mp3", "aac", "alac", "isomp4"] }
